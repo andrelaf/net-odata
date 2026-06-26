@@ -427,3 +427,11 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# SQLite (banco gerado/seedado em runtime — portátil, recriado no startup)
+*.db
+*.db-shm
+*.db-wal
+
+# Vite build output
+web/**/dist/
